@@ -4,6 +4,13 @@ Let's create a new blueprint from the XStatsComponent. In this component we will
 
 ![image](https://user-images.githubusercontent.com/33525453/185365884-faf2f454-25c6-40da-9371-aae19d7de8ab.png)
 
-I will call it **BP_XStatsComponent**
+I will name it **BP_XStatsComponent**
 
 ![image](https://user-images.githubusercontent.com/33525453/185366009-40283fa9-d011-4526-a849-a98530db3d7d.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185366292-4bbfb8f6-8fa1-4bc5-8203-572e5fa60e8f.png)
+
+Now let's open `BP_XStatsComponent` and add a `Health` variable to it, which will be of the `float` type! Let's also add the `MinHealth` and `MaxHealth` variables!
+
+![image](https://user-images.githubusercontent.com/33525453/185366682-81c4ff74-909b-41f2-8375-7e859dc5ab5d.png)
+
