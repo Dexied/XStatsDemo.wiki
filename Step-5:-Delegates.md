@@ -1,0 +1,1 @@
+To get information about changes in statistics or modifiers, you need delegates (dispatchers).
