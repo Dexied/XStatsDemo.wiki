@@ -13,3 +13,9 @@ If you don't create a variable with the `Min` prefix, the default is `0` as the 
 For example, in this case the `Health` value will be automatically clamped between `MinHealth` and `MaxHealth`
 
 ![image](https://user-images.githubusercontent.com/33525453/185497216-5cff2f4b-f438-423e-8959-9ff1db606300.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185496693-42648327-d25b-4fcc-a875-8c6d97660158.png)
+
+You can also get minimum and maximum values like this:
+
+![image](https://user-images.githubusercontent.com/33525453/185498080-9465341c-f5c0-4a38-bf80-66394152a1fc.png)
