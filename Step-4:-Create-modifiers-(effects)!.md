@@ -61,3 +61,30 @@ For example:
 ![image](https://user-images.githubusercontent.com/33525453/185473314-91cd2b16-755a-4107-9839-fb2961e3ae65.png)
 
 ![image](https://user-images.githubusercontent.com/33525453/185473528-2122ca84-5c34-45cc-950a-9009cdec85ef.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
+Now you can add modifiers and remove them. To add a modifier you have to call functions from the XStatsComponent.
+
+![image](https://user-images.githubusercontent.com/33525453/185493894-7fad1291-2ac6-4326-9239-ba76ce4babfd.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
+If you are using multiplayer, you must create server-side modifiers. For example like this
+
+![image](https://user-images.githubusercontent.com/33525453/185494179-e53b24fa-bd1f-4e2a-8f1b-2b5329d3f7c5.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
+To remove modifiers, use these functions.
+
+![image](https://user-images.githubusercontent.com/33525453/185494508-0a6ef94b-9644-4560-bbb6-4bada97f76f8.png)
+
+For example, in multiplayer it would look like this:
+
+![image](https://user-images.githubusercontent.com/33525453/185494634-c6024131-ae28-4893-a85d-bcdfceb30715.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
+
+
