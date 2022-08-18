@@ -29,3 +29,16 @@ Modifiers are of two kinds:
 
 ![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
+Now that you know how modifiers work, let's create one modifier that will increase our health every second.
+
+First, create a new blueprint from the `XStatsModifierTickable`.
+
+![image](https://user-images.githubusercontent.com/33525453/185456953-c4bc96d5-111a-493d-8c86-f704c30e6a36.png)
+
+![image](https://user-images.githubusercontent.com/33525453/185457018-d27962cb-0bc6-495f-be0f-a7686d8c07c8.png)
+
+I will name it BP_HealthRegenerationModifier.
+
+![image](https://user-images.githubusercontent.com/33525453/185457076-ccd7017b-cb83-4313-b49a-c69888080987.png)
+
+
