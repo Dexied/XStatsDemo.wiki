@@ -45,4 +45,7 @@ Now let's open this modifier blueprint! In the open blueprint, add this function
 
 ![image](https://user-images.githubusercontent.com/33525453/185457807-3f01d302-78b6-4898-a1a8-feb4b60d1a36.png)
 
+Now let's improve this functionality and make it so that this modifier is automatically deleted after a certain time. 
+
+![image](https://user-images.githubusercontent.com/33525453/185458385-b318dd29-10ff-432e-b916-bbfa7c300e80.png)
 
