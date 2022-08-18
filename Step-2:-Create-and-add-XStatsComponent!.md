@@ -14,3 +14,10 @@ Now let's open `BP_XStatsComponent` and add a `Health` variable to it, which wil
 
 ![image](https://user-images.githubusercontent.com/33525453/185366682-81c4ff74-909b-41f2-8375-7e859dc5ab5d.png)
 
+![line](https://user-images.githubusercontent.com/33525453/185366292-4bbfb8f6-8fa1-4bc5-8203-572e5fa60e8f.png)
+
+Let's make the `Health` variable replicable by selecting `RepNotify` in the `Details` panel on the right
+
+![image](https://user-images.githubusercontent.com/33525453/185366974-e53bd36c-a683-475e-a1c3-2390553f5bb9.png)
+
+
