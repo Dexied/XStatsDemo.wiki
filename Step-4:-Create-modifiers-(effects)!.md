@@ -22,7 +22,7 @@ Modifiers are of two kinds:
 
 ![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
-* `PostTick` - This event only works in `XStatsModifierTickable`. It starts immediately after `PostActivate` and will run until the modifier is destroyed.
+* `PostTick` - This event only works in `XStatsModifierTickable`. It starts immediately after `PostActivate` and will run until the modifier is destroyed. For example, you can make the player's energy decrease every second.
 
 ![image](https://user-images.githubusercontent.com/33525453/185456139-814afefe-40cb-48f7-a4cf-5cef3005f0c6.png)
 
