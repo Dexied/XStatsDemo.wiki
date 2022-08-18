@@ -7,3 +7,9 @@ It would look something like this.
 ![line](https://user-images.githubusercontent.com/33525453/185496693-42648327-d25b-4fcc-a875-8c6d97660158.png)
 
 If you don't create a variable with the `Min` prefix, the default is `0` as the minimum value. If you do not create a variable with the prefix `Max`, then the maximum value for the statistics will be the maximum number float.
+
+![line](https://user-images.githubusercontent.com/33525453/185496693-42648327-d25b-4fcc-a875-8c6d97660158.png)
+
+For example, in this case the `Health` value will be automatically clamped between `MinHealth` and `MaxHealth`
+
+![image](https://user-images.githubusercontent.com/33525453/185497216-5cff2f4b-f438-423e-8959-9ff1db606300.png)
