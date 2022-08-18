@@ -86,5 +86,9 @@ For example, in multiplayer it would look like this:
 
 ![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
+You can find a complete list of functions here:
 
+![image](https://user-images.githubusercontent.com/33525453/185494814-5f8a94bf-4a17-42ee-ae14-bb8634f01e5f.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
