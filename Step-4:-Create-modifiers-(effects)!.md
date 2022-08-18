@@ -14,11 +14,18 @@ Modifiers are of two kinds:
 
 ![image](https://user-images.githubusercontent.com/33525453/185455643-d2b409f5-a699-45f9-9638-e8a8dd7138a2.png)
 
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
 * `PostDeactivate` - This event is triggered as soon as the modifier is destroyed. 
 
 ![image](https://user-images.githubusercontent.com/33525453/185455565-e4d5d086-5cc9-4cc9-b7b0-a466b94bbe8f.png)
 
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
-* `PostTick` - 
+* `PostTick` - This event only works in `XStatsModifierTickable`. It starts immediately after `PostActivate` and will run until the modifier is destroyed.
+
+![image](https://user-images.githubusercontent.com/33525453/185456139-814afefe-40cb-48f7-a4cf-5cef3005f0c6.png)
+
+
 ![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
