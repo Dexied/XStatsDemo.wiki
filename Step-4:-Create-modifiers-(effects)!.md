@@ -10,3 +10,15 @@ Modifiers are of two kinds:
 
 ![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
 
+* `PostActivate` - This event is triggered as soon as the modifier is created. At this point you can already get `XStatsComponent` and `CustomData`.
+
+![image](https://user-images.githubusercontent.com/33525453/185455643-d2b409f5-a699-45f9-9638-e8a8dd7138a2.png)
+
+* `PostDeactivate` - This event is triggered as soon as the modifier is destroyed. 
+
+![image](https://user-images.githubusercontent.com/33525453/185455565-e4d5d086-5cc9-4cc9-b7b0-a466b94bbe8f.png)
+
+
+* `PostTick` - 
+![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
