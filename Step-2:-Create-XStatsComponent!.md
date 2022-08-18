@@ -38,3 +38,10 @@ Let's set `MinHealth` to `0`.
 
 Let's set `MaxHealth` to `200`.
 
+![line](https://user-images.githubusercontent.com/33525453/185366292-4bbfb8f6-8fa1-4bc5-8203-572e5fa60e8f.png)
+
+Now compile and save this blueprint!
+
+![image](https://user-images.githubusercontent.com/33525453/185368377-5051deef-9f99-4cda-8eb2-927c85a2e7b3.png)
+
+![line](https://user-images.githubusercontent.com/33525453/185366292-4bbfb8f6-8fa1-4bc5-8203-572e5fa60e8f.png)
