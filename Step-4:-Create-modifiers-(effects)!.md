@@ -37,8 +37,12 @@ First, create a new blueprint from the `XStatsModifierTickable`.
 
 ![image](https://user-images.githubusercontent.com/33525453/185457018-d27962cb-0bc6-495f-be0f-a7686d8c07c8.png)
 
-I will name it BP_HealthRegenerationModifier.
+I will name it `BP_HealthRegenerationModifier`.
 
 ![image](https://user-images.githubusercontent.com/33525453/185457076-ccd7017b-cb83-4313-b49a-c69888080987.png)
+
+Now let's open this modifier blueprint! In the open blueprint, add this functionality.
+
+![image](https://user-images.githubusercontent.com/33525453/185457807-3f01d302-78b6-4898-a1a8-feb4b60d1a36.png)
 
 
