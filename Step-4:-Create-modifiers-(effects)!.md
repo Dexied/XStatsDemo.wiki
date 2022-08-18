@@ -51,3 +51,13 @@ Now let's improve this functionality and make it so that this modifier is automa
 ![image](https://user-images.githubusercontent.com/33525453/185458385-b318dd29-10ff-432e-b916-bbfa7c300e80.png)
 
 ![line](https://user-images.githubusercontent.com/33525453/185454906-be92595e-24cd-4ce1-88ff-5ba136711fd3.png)
+
+Also, in the modifier blueprints, if you open `ClassDefaults`, you will see an array of `ModifierTags` in the `Details` panel. With these tags you can easily find modifiers and remove them.
+
+![image](https://user-images.githubusercontent.com/33525453/185472850-5df221b1-bec7-4184-a428-5ae39d6d4f7a.png)
+
+For example:
+
+![image](https://user-images.githubusercontent.com/33525453/185473314-91cd2b16-755a-4107-9839-fb2961e3ae65.png)
+
+![image](https://user-images.githubusercontent.com/33525453/185473528-2122ca84-5c34-45cc-950a-9009cdec85ef.png)
