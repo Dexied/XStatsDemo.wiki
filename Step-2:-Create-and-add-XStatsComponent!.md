@@ -32,7 +32,9 @@ After that we will have the `OnRep_Health` function, open it and add `OnStatsCha
 
 Now let's set the default values.
 
-`Health` will be set to `100`. 
+`Health` will be set to `100`.
+
 Let's set `MinHealth` to `0`.
+
 Let's set `MaxHealth` to `200`.
 
