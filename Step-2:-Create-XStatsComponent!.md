@@ -20,15 +20,24 @@ Let's make the `Health` variable replicable by selecting `RepNotify` in the `Det
 
 ![image](https://user-images.githubusercontent.com/33525453/185366974-e53bd36c-a683-475e-a1c3-2390553f5bb9.png)
 
-![line](https://user-images.githubusercontent.com/33525453/185366292-4bbfb8f6-8fa1-4bc5-8203-572e5fa60e8f.png)
+***
 
 After that we will have the `OnRep_Health` function, open it and add `OnStatsChanged` there!
 
+**In version 5.8 and above, you must call the CallOnStatsChanged function instead of the OnStatsChanged delegate.**
+THIS IS IMPORTANT, as this function will automatically call the OnStatsChanged delegate in the game thread!
+
+<img width="740" height="432" alt="image" src="https://github.com/user-attachments/assets/e8f83889-2331-4e70-9d1b-4a0a45e906f3" />
+
+
+**In VERSIONS 5.5-5.7 you can use a simple delegate!**
 ![image](https://user-images.githubusercontent.com/33525453/185367372-6315890d-58b9-4d46-8fd4-9958adf02290.png)
 
 ![image](https://user-images.githubusercontent.com/33525453/185367612-2ae3ccbd-3ce7-4e8d-b440-a19bf10d9a85.png)
 
-![line](https://user-images.githubusercontent.com/33525453/185366292-4bbfb8f6-8fa1-4bc5-8203-572e5fa60e8f.png)
+
+
+***
 
 Now let's set the default values.
 
