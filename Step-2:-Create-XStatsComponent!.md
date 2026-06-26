@@ -30,6 +30,7 @@ THIS IS IMPORTANT, as this function will automatically call the OnStatsChanged d
 <img width="740" height="432" alt="image" src="https://github.com/user-attachments/assets/e8f83889-2331-4e70-9d1b-4a0a45e906f3" />
 
 
+*
 **In VERSIONS 5.5-5.7 you can use a simple delegate!**
 ![image](https://user-images.githubusercontent.com/33525453/185367372-6315890d-58b9-4d46-8fd4-9958adf02290.png)
 
